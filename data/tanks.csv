@@ -1,0 +1,6 @@
+site_id,tank_id,latitude,longitude,tank_diameter_m,max_height_m,max_volume_m3,roof_type,data_source,last_verified_at
+site_paris,TK-P01,48.8566,2.3522,22.0,14.5,5511.9,floating_roof,surveyed,2024-01-15
+site_paris,TK-P02,48.857,2.353,18.0,12.0,3053.6,floating_roof,estimated,2024-01-15
+site_rome,TK-R01,41.9028,12.4964,30.0,18.0,12723.5,floating_roof,surveyed,2023-11-20
+site_rome,TK-R02,41.9035,12.497,30.0,18.0,12723.5,floating_roof,surveyed,2023-11-20
+site_madrid,TK-M01,40.4168,-3.7038,25.0,16.0,7854.0,floating_roof,estimated,2024-03-01
