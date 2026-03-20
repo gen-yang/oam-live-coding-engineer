@@ -5,3 +5,4 @@ __pycache__/
 pytest-cache-files-*/
 *.egg-info/
 .DS_Store
+INTERVIEWER_GUIDE.md
