@@ -4,8 +4,6 @@ This repo contains a small data pipeline for the **Oil & Gas Asset Monitoring (O
 
 The pipeline reads satellite observations of floating-roof oil tanks, computes volumes from fill-level measurements, and produces a gap-filled daily timeseries for a client dashboard.
 
-**Time budget: ~20 minutes total.**
-
 ---
 
 ## Setup
@@ -39,7 +37,7 @@ tests/
 
 ---
 
-## Part 1 — Code Review (~8 min)
+## Part 1 — Code Review
 
 Read through `pipeline/ingest.py`. This was written as a quick prototype — it works on the current data, but we'd like to harden it before deploying to production.
 
@@ -53,7 +51,7 @@ Talk through your thinking as you go.
 
 ---
 
-## Part 2 — Pair Coding (~10 min)
+## Part 2 — Pair Coding
 
 Add input validation to the pipeline. Write a function:
 
